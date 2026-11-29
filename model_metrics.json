@@ -1,0 +1,96 @@
+{
+  "models": [
+    {
+      "Model": "Linear Regression",
+      "MAE": 21140.78399456798,
+      "MSE": 1221010835.7122185,
+      "RMSE": 34942.96546820574,
+      "R2 Score": 0.8408137016952256,
+      "Variance Explained (%)": 84.08137016952256
+    },
+    {
+      "Model": "XGBoost (Default)",
+      "MAE": 18437.982421875,
+      "MSE": 807303296.0,
+      "RMSE": 28413.08318363215,
+      "R2 Score": 0.8947498202323914,
+      "Variance Explained (%)": 89.47498202323914
+    },
+    {
+      "Model": "XGBoost (Tuned)",
+      "MAE": 17313.740234375,
+      "MSE": 742587840.0,
+      "RMSE": 27250.46495016186,
+      "R2 Score": 0.9031869173049927,
+      "Variance Explained (%)": 90.31869173049927
+    }
+  ],
+  "best_model": "XGBoost (Tuned)",
+  "best_metrics": {
+    "mae": 17313.74,
+    "rmse": 27250.46,
+    "r2": 0.9032
+  },
+  "top_feature_importances": [
+    {
+      "Feature": "numeric__OverallQual",
+      "Importance": 0.21397319436073303
+    },
+    {
+      "Feature": "ordinal__ExterQual",
+      "Importance": 0.19575092196464539
+    },
+    {
+      "Feature": "numeric__GarageCars",
+      "Importance": 0.10598780959844589
+    },
+    {
+      "Feature": "ordinal__BsmtQual",
+      "Importance": 0.049805037677288055
+    },
+    {
+      "Feature": "ordinal__KitchenQual",
+      "Importance": 0.04763781651854515
+    },
+    {
+      "Feature": "nominal__Neighborhood_Edwards",
+      "Importance": 0.04352094978094101
+    },
+    {
+      "Feature": "nominal__CentralAir_Y",
+      "Importance": 0.033744052052497864
+    },
+    {
+      "Feature": "numeric__GrLivArea",
+      "Importance": 0.031199438497424126
+    },
+    {
+      "Feature": "nominal__MSZoning_RM",
+      "Importance": 0.02370753511786461
+    },
+    {
+      "Feature": "nominal__Neighborhood_OldTown",
+      "Importance": 0.01889754645526409
+    },
+    {
+      "Feature": "numeric__TotalBsmtSF",
+      "Importance": 0.01585279405117035
+    },
+    {
+      "Feature": "nominal__Neighborhood_NoRidge",
+      "Importance": 0.015794508159160614
+    },
+    {
+      "Feature": "nominal__Neighborhood_ClearCr",
+      "Importance": 0.014328902587294579
+    },
+    {
+      "Feature": "numeric__1stFlrSF",
+      "Importance": 0.014112611301243305
+    },
+    {
+      "Feature": "nominal__MSZoning_RL",
+      "Importance": 0.013363794423639774
+    }
+  ]
+}

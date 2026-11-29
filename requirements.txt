@@ -1,13 +1,10 @@
-<<<<<<< HEAD
 streamlit
 scikit-learn
+xgboost
 pandas
 numpy
+joblib
 matplotlib
-=======
-streamlit
-scikit-learn
-pandas
-numpy
-matplotlib
->>>>>>> 4012b32f25db957a50289a06045d53ed9044c0bd
+seaborn
+scipy
+plotly
